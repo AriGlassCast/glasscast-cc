@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-01T09:37:00-05:00",
+  "updated": "2026-12-01T10:06:47-05:00",
   "calendar": [
-    {"start":"2026-12-01T10:30","end":"2026-12-01T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Chris, Shan","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-01T10:30","end":"2026-12-01T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-01T18:00","end":"2026-12-01T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-02T09:00","end":"2026-12-02T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-03T09:00","end":"2026-12-03T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-04T09:00","end":"2026-12-04T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-05T17:00","end":"2026-12-05T18:30","title":"Invitation: Bar/Bat Mitzvah","meta":"","dur":"1h30","cal":"glasscast"},
     {"start":"2026-12-07T09:00","end":"2026-12-07T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-07T09:30","end":"2026-12-07T10:00","title":"catch up with Ari","meta":"Microsoft Teams Meeting · Adam","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-07T09:30","end":"2026-12-07T10:00","title":"catch up with Ari","meta":"Microsoft Teams · Adam","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-07T17:00","end":"2026-12-07T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-08T09:00","end":"2026-12-08T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
     {"from":"Ari Chasin","subject":"Corner pilot, Mon 11/30","snippet":"GLASSCAST D1 day 94 Corner pilot daily Monday, November 30","time":"8:22 AM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"$2,908.99 previous day | CornerOS Meridian - Nov 30, 2026","snippet":"Corner Media | Meridian $2908.99 previous day Billing Time","time":"7:00 AM","priority":"high"},
     {"from":"Jessica Porterfield","subject":"SV + Primesight Weekly Partnership Report - Week of 11/23/26","snippet":"Hi Primesight Team, I hope your week is off to a great start!","time":"1:23 PM","priority":"med"},
-    {"from":"Adam Pierce","subject":"RE: Call","snippet":"Mazel Tov! No problem. Will send you some openings for next week","time":"12:58 PM","priority":"med"}
+    {"from":"Adam Pierce","subject":"RE: Call","snippet":"Mazel Tov! No problem. Will send you some openings for next","time":"12:58 PM","priority":"med"},
+    {"from":"Ari Chasin","subject":"Corner pilot, Sun 11/29","snippet":"GLASSCAST D1 day 93 Corner pilot daily Sunday, November 29","time":"8:17 AM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
