@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:09:00-05:00",
+  "updated": "2026-12-01T18:08:40-05:00",
   "calendar": [
     {"start":"2026-12-01T18:00","end":"2026-12-01T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-02T09:00","end":"2026-12-02T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -10,13 +10,13 @@
     {"start":"2026-12-07T09:30","end":"2026-12-07T10:00","title":"catch up with Ari","meta":"Teams · Adam, Don","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-07T17:00","end":"2026-12-07T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-08T09:00","end":"2026-12-08T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-08T10:30","end":"2026-12-08T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-08T10:30","end":"2026-12-08T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Chris, Shan, Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"$1,979.94 today | CornerOS Meridian - 4 p.m. update","snippet":"Corner Media | Meridian Dec 1, 2026 - 4 pm update (Eastern)","time":"4:00 PM","priority":"high"},
-    {"from":"Richard Plaskow","subject":"Re: LCD development samples - Proposal and invoice","snippet":"Hi Doug. Ok. Thank you. Sampling would be 30 days. We would...","time":"9:45 AM","priority":"med"},
-    {"from":"Jessica Porterfield","subject":"SV + Primesight Weekly Partnership Report - Week of 11/23","snippet":"Hi Primesight Team, I hope your week is off to a great start!","time":"1:23 PM","priority":"med"},
-    {"from":"Adam Pierce","subject":"RE: Call","snippet":"Mazel Tov! No problem. Will send you some openings for next...","time":"12:58 PM","priority":"med"}
+    {"from":"Ari Chasin","subject":"Corner pilot, Mon 11/30","snippet":"GLASSCAST D1 day 94 Corner pilot daily Monday, November 30","time":"8:22 AM","priority":"high"},
+    {"from":"Jessica Porterfield","subject":"SV + Primesight Weekly Partnership Report - Week of 11/23/26","snippet":"Hi Primesight Team, I hope your week is off to a great start!","time":"1:23 PM","priority":"med"},
+    {"from":"Adam Pierce","subject":"RE: Call","snippet":"Mazel Tov! No problem. Will send you some openings for next week","time":"12:58 PM","priority":"med"},
+    {"from":"Ari Chasin","subject":"Corner pilot, Sun 11/29","snippet":"GLASSCAST D1 day 93 Corner pilot daily Sunday, November 29","time":"8:17 AM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
