@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:09:00-05:00",
+  "updated": "2026-12-03T12:06:11-05:00",
   "calendar": [
     {"start":"2026-12-04T08:00","end":"2026-12-04T09:30","title":"Ryder Steroid Shot @ 8:30am (arrive 8am)","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-04T09:00","end":"2026-12-04T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -9,7 +9,7 @@
     {"start":"2026-12-07T09:30","end":"2026-12-07T10:00","title":"catch up with Ari","meta":"Teams · Adam, Don","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-07T17:00","end":"2026-12-07T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-08T09:00","end":"2026-12-08T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-08T10:30","end":"2026-12-08T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Shan, Doug","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-08T10:30","end":"2026-12-08T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-08T12:30","end":"2026-12-08T12:55","title":"Ryder Steroid Shot @ 3:30pm HSS","meta":"Carina","dur":"25m","cal":"personal"}
   ],
   "mail": [
