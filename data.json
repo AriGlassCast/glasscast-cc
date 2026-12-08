@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T17:09:00-05:00",
+  "updated": "2026-12-08T18:08:00-05:00",
   "calendar": [
     {"start":"2026-12-08T18:00","end":"2026-12-08T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-09T09:00","end":"2026-12-09T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-09T16:00","end":"2026-12-09T16:45","title":"MS Teams call - discussing D2P","meta":"Teams · Ben, Doug","dur":"45m","cal":"glasscast"},
     {"start":"2026-12-10T09:00","end":"2026-12-10T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-10T15:00","end":"2026-12-10T15:30","title":"Primesight - Screenverse Sync","meta":"Meet · Jessica, Nasra, Doug, Nick, Teju","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-10T15:00","end":"2026-12-10T15:30","title":"Primesight - Screenverse Sync","meta":"Meet · Jessica, Nasra, Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-10T18:00","end":"2026-12-10T18:30","title":"GlassCast | dp catch-up","meta":"Teams · David, Peter, Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-11T09:00","end":"2026-12-11T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-14T09:00","end":"2026-12-14T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-15T09:00","end":"2026-12-15T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Yes, perfect. I'll send somes notes before our call as well.","time":"2:28 PM","priority":"high"},
-    {"from":"Deakin Bell","subject":"Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Hey Kevin! Great to see you, the CEN crew and the wider Romano","time":"1:46 PM","priority":"med"},
-    {"from":"Jessica Porterfield","subject":"Primesight Q4 2026 PerView Results","snippet":"Hi Primesight Team, I hope you all had a wonderful weekend.","time":"12:36 PM","priority":"med"},
-    {"from":"Jessica Porterfield","subject":"Introducing Your New Weekly Screenverse Report - Primesight","snippet":"Hi Primesight Team, I have something fabulous for you and I am","time":"12:20 PM","priority":"med"}
+    {"from":"Kevin Romano","subject":"Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Hi Deakin, thanks for the introduction, and great seeing you...","time":"5:56 PM","priority":"med"},
+    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Yes, perfect. I'll send some notes before our call as well.","time":"2:28 PM","priority":"high"},
+    {"from":"Jessica Porterfield","subject":"Primesight Q4 2026 PerView Results","snippet":"Hi Primesight Team, I hope you all had a wonderful weekend...","time":"12:36 PM","priority":"med"},
+    {"from":"Jessica Porterfield","subject":"Introducing Your New Weekly Screenverse Report - Primesight","snippet":"Hi Primesight Team, I have something fabulous for you and I...","time":"12:20 PM","priority":"med"}
   ],
   "kpi": {
       "events": 10,
