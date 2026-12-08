@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:08:30-05:00",
+  "updated": "2026-12-08T14:09:00-05:00",
   "calendar": [
     {"start":"2026-12-08T18:00","end":"2026-12-08T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-09T09:00","end":"2026-12-09T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Shan, Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Jessica Porterfield","subject":"Primesight Q4 2026 PerView Results","snippet":"Hi Primesight Team, I hope you all had a wonderful weekend.","time":"12:36 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Hi Ben, Are you around to chat before Thursday night ET? We","time":"8:56 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner pilot, Mon 12/7: two copies, read the 8:19 one","snippet":"Two \"Corner pilot, Mon 12/7\" emails landed a minute apart.","time":"8:26 AM","priority":"high"},
-    {"from":"CornerOS / Meridian","subject":"$3,079.14 previous day | CornerOS Meridian - Network average","snippet":"Reported net revenue rose to $3079.14 on Dec 7, up 9.7% from Dec 6.","time":"7:00 AM","priority":"med"}
+    {"from":"Jessica Porterfield","subject":"Primesight Q4 2026 PerView Results","snippet":"Hi Primesight Team, I hope you all had a wonderful weekend...","time":"12:36 PM","priority":"med"},
+    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Hi Ben, Are you around to chat before Thursday night ET? We...","time":"8:56 AM","priority":"high"},
+    {"from":"Ari Chasin","subject":"Corner pilot, Mon 12/7: two copies, read the 8:19 one","snippet":"Two 'Corner pilot, Mon 12/7' emails landed a minute apart...","time":"8:26 AM","priority":"high"},
+    {"from":"CornerOS / Meridian","subject":"$3,079.14 previous day | CornerOS Meridian","snippet":"Reported net revenue rose to $3079.14 on Dec 7, up 9.7% from...","time":"7:00 AM","priority":"med"}
   ],
   "kpi": {
       "events": 10,
