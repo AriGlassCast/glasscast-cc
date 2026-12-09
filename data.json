@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-09T09:08:00-05:00",
+  "updated": "2026-12-09T10:08:30-05:00",
   "calendar": [
-    {"start":"2026-12-09T09:00","end":"2026-12-09T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-09T16:00","end":"2026-12-09T16:45","title":"MS Teams call - discussing D2P","meta":"Microsoft Teams Meeting · Ben","dur":"45m","cal":"glasscast"},
+    {"start":"2026-12-09T16:00","end":"2026-12-09T16:45","title":"MS Teams call - discussing D2P","meta":"Microsoft Teams · Ben","dur":"45m","cal":"glasscast"},
     {"start":"2026-12-10T09:00","end":"2026-12-10T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-10T15:00","end":"2026-12-10T15:30","title":"Primesight - Screenverse Sync","meta":"Meet · Doug, Nasra, Jessica, Nick, Teju","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-10T18:00","end":"2026-12-10T18:30","title":"GlassCast | dp catch-up","meta":"Microsoft Teams Meeting · David","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-10T18:00","end":"2026-12-10T18:30","title":"GlassCast | dp catch-up","meta":"Microsoft Teams · David","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-11T09:00","end":"2026-12-11T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-14T09:00","end":"2026-12-14T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-14T17:00","end":"2026-12-14T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-15T09:00","end":"2026-12-15T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Chris, Shan","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Chris, Shan","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-15T14:30","end":"2026-12-15T14:55","title":"*2:40pm Ortho Appointment (Carina in office Ari will pick her up @ 2:10pm)","meta":"Carina","dur":"25m","cal":"personal"}
   ],
   "mail": [
     {"from":"Ari Chasin","subject":"Corner pilot, Tue 12/8","snippet":"GLASSCAST D1 day 102 Corner pilot daily Tuesday, December 8","time":"8:20 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner charts, Tue 12/8","snippet":"D1 $237.49 per screen vs the $24.26 line (+213.23), D2 $173.63","time":"7:07 AM","priority":"high"},
-    {"from":"Kevin Romano","subject":"RE: Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Thank you, Doug. Looking forward to speaking on Friday. Kevin","time":"7:28 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Yes, perfect. I'll send somes notes before our call as well.","time":"2:28 PM","priority":"high"}
+    {"from":"Ari Chasin","subject":"Corner charts, Tue 12/8","snippet":"D1 $237.49 per screen vs the $24.26 line (+213.23), D2","time":"7:07 AM","priority":"high"},
+    {"from":"Kevin Romano","subject":"Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Thank you, Doug. Looking forward to speaking on Friday.","time":"7:28 PM","priority":"med"},
+    {"from":"Doug Bideaux","subject":"Response from D2P","snippet":"Yes, perfect. I'll send somes notes before our call as well.","time":"2:28 PM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
