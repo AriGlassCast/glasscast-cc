@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:09:00-05:00",
+  "updated": "2026-12-10T09:08:30-05:00",
   "calendar": [
     {"start":"2026-12-10T09:00","end":"2026-12-10T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-10T13:45","end":"2026-12-10T14:10","title":"Leave to pick up Ryder @2:00pm. Train is at 2:31pm.","meta":"Carina","dur":"25m","cal":"personal"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-14T17:00","end":"2026-12-14T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"}
   ],
   "mail": [
-    {"from":"Ari Chasin","subject":"Corner pilot, Tue 12/8","snippet":"GLASSCAST D1 day 102 Corner pilot daily Tuesday, December 8","time":"8:20 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner charts, Tue 12/8","snippet":"D1 $237.49 per screen vs the $24.26 line (+213.23), D2 $173.63","time":"7:07 AM","priority":"high"},
-    {"from":"Kevin Romano","subject":"RE: Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Thank you, Doug. Looking forward to speaking on Friday.","time":"7:28 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Yes, perfect. I'll send somes notes before our call as well.","time":"2:28 PM","priority":"high"}
+    {"from":"Ari Chasin","subject":"Corner pilot, Wed 12/9","snippet":"GLASSCAST D1 day 103 Corner pilot daily Wednesday, December 9","time":"8:17 AM","priority":"high"},
+    {"from":"Ari Chasin","subject":"Corner charts, Wed 12/9","snippet":"D1 $394.46 per screen vs the $24.26 line (+370.20) on 8 of 9","time":"7:14 AM","priority":"high"},
+    {"from":"CornerOS / Meridian","subject":"$4,563.31 previous day | CornerOS Meridian","snippet":"Reported net revenue rose to $4563.31 on Dec 9, up 57.4% from","time":"7:00 AM","priority":"high"},
+    {"from":"Ari Chasin","subject":"Corner pilot, Tue 12/8","snippet":"GLASSCAST D1 day 102 Corner pilot daily Tuesday, December 8","time":"8:20 AM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
