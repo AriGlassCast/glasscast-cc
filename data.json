@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-10T14:08:30-05:00",
+  "updated": "2026-12-10T15:09:00-05:00",
   "calendar": [
-    {"start":"2026-12-10T15:00","end":"2026-12-10T15:30","title":"Primesight - Screenverse Sync","meta":"Meet · Jessica, Nasra, David, Matteo, Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-10T16:00","end":"2026-12-10T17:30","title":"Dr. Karen Onel (arrive by 4pm if possible, Appointment 4:30pm)","meta":"535 East 70th Street · Carina","dur":"1h30","cal":"personal"},
-    {"start":"2026-12-10T18:00","end":"2026-12-10T18:30","title":"GlassCast | dp catch-up","meta":"Teams · David, Peter, Doug","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-10T15:00","end":"2026-12-10T15:30","title":"Primesight - Screenverse Sync","meta":"Meet · Jessica, Nasra, David, Doug, Matteo, Nick, Teju","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-10T16:00","end":"2026-12-10T17:30","title":"Dr. Karen Onel (arrive by 4pm if possible, Appointment 4:30pm)","meta":"535 East 70th Street, 5th Floor · Carina","dur":"1h30","cal":"personal"},
+    {"start":"2026-12-10T18:00","end":"2026-12-10T18:30","title":"GlassCast | dp catch-up","meta":"Microsoft Teams · David","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-11T09:00","end":"2026-12-11T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-11T09:45","end":"2026-12-11T10:10","title":"Give Louie Medicine","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-11T11:45","end":"2026-12-11T12:10","title":"Louie Vet Appointment @ noon","meta":"Carina","dur":"25m","cal":"personal"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Shan, Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Adam Pierce","subject":"RE: Venue Payments","snippet":"Okay We will take care of this. I will send to La Toya to cut a check","time":"1:17 PM","priority":"med"},
+    {"from":"Adam Pierce","subject":"RE: Venue Payments","snippet":"I can do Tuesday morning Please let me know what time (9-11AM)","time":"2:09 PM","priority":"med"},
     {"from":"Ari Chasin","subject":"Corner pilot, Wed 12/9","snippet":"GLASSCAST D1 day 103 Corner pilot daily Wednesday, December 9","time":"8:17 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner charts, Wed 12/9","snippet":"D1 $394.46 per screen vs the $24.26 line (+370.20) on 8 of 9 active","time":"7:14 AM","priority":"high"},
-    {"from":"CornerOS / Meridian","subject":"$4,563.31 previous day | CornerOS Meridian","snippet":"Reported net revenue rose to $4563.31 on Dec 9, up 57.4% from Dec 8.","time":"7:00 AM","priority":"high"}
+    {"from":"Ari Chasin","subject":"Corner charts, Wed 12/9","snippet":"D1 $394.46 per screen vs the $24.26 line (+370.20) on 8 of 9","time":"7:14 AM","priority":"high"},
+    {"from":"CornerOS / Meridian","subject":"$4,563.31 previous day | CornerOS Meridian","snippet":"Reported net revenue rose to $4563.31 on Dec 9, up 57.4%","time":"7:00 AM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
