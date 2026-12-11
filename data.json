@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-11T15:09:00-05:00",
+  "updated": "2026-12-11T16:08:00-05:00",
   "calendar": [
     {"start":"2026-12-11T16:00","end":"2026-12-11T16:45","title":"Better & GlassCast","meta":"Meet · Vlad, Doug","dur":"45m","cal":"glasscast"},
     {"start":"2026-12-14T09:00","end":"2026-12-14T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-14T15:45","end":"2026-12-14T16:10","title":"Ryder PT @ 4:00pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-14T17:00","end":"2026-12-14T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-15T09:00","end":"2026-12-15T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-15T09:30","end":"2026-12-15T10:00","title":"Finalize Primesight","meta":"Microsoft Teams Meeting · Adam","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-15T09:30","end":"2026-12-15T10:00","title":"Finalize Primesight","meta":"Teams · Adam, Doug, Don, Michael","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Shan, Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-15T14:15","end":"2026-12-15T14:40","title":"Louie Vet Appointment @ 2:30pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-15T14:30","end":"2026-12-15T14:55","title":"*2:40pm Ortho Appointment (Carina in office Ari will pick her up @ 2:10pm)","meta":"Carina","dur":"25m","cal":"personal"},
-    {"start":"2026-12-15T18:00","end":"2026-12-15T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
-    {"start":"2026-12-16T09:00","end":"2026-12-16T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-15T18:00","end":"2026-12-15T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"$3,032.60 today | CornerOS Meridian - Noon update","snippet":"Corner Media | Meridian Dec 11, 2026 · Noon update (Eastern)","time":"12:06 PM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"RE: Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Hey Kevin, Sorry for the slow reply.","time":"8:27 AM","priority":"high"},
+    {"from":"Kevin Romano","subject":"Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Thank you for the detailed rundown. I'm sorry we missed this","time":"3:30 PM","priority":"med"},
     {"from":"Doug Bideaux","subject":"Re: Venue Payments","snippet":"Tuesday morning good for me as well","time":"3:54 PM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"Re: Response from D2P","snippet":"Yes, perfect. I'll send some notes before our call as well.","time":"2:28 PM","priority":"high"},
     {"from":"Jessica Porterfield","subject":"Primesight Q4 2026 PerView Results","snippet":"Hi Primesight Team, I hope you all had a wonderful weekend.","time":"12:36 PM","priority":"med"}
   ],
   "kpi": {
