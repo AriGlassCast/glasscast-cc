@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14T13:07:00-05:00",
+  "updated": "2026-12-14T14:06:30-05:00",
   "calendar": [
     {"start":"2026-12-14T15:45","end":"2026-12-14T16:10","title":"Ryder PT @ 4:00pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-14T17:00","end":"2026-12-14T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-15T09:00","end":"2026-12-15T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-15T09:30","end":"2026-12-15T10:00","title":"Finalize Primesight","meta":"Microsoft Teams Meeting · Adam","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-15T09:30","end":"2026-12-15T10:00","title":"Finalize Primesight","meta":"Microsoft Teams · Adam","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Chris, Shan","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-15T14:15","end":"2026-12-15T14:40","title":"Louie Vet Appointment @ 2:30pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-15T14:30","end":"2026-12-15T14:55","title":"*2:40pm Ortho Appointment (Carina in office Ari will pick her up @ 2:10pm)","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-15T18:00","end":"2026-12-15T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-17T09:00","end":"2026-12-17T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"$15,595 projected | GlassCast revenue","snippet":"$15595 projected today GlassCast revenue Monday, Dec 14...","time":"12:41 PM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"bringing EMG screens back over into Primesight","snippet":"Hey guys, I know Ari and Don spoke about bringing the DC...","time":"9:42 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner pilot, Sun 12/13","snippet":"GLASSCAST D1 day 107 Corner pilot daily Sunday, December 13...","time":"8:18 AM","priority":"high"},
-    {"from":"Vistar Media Notifier","subject":"Vistar Scheduled Report: NYC Corner Venues","snippet":"Your scheduled report was successfully generated. Please see...","time":"8:05 AM","priority":"low"}
+    {"from":"Doug Bideaux","subject":"$15,595 projected | GlassCast revenue","snippet":"$15595 projected today GlassCast revenue Monday, Dec 14","time":"12:41 PM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"bringing EMG screens back over into Primesight","snippet":"Hey guys, I know Ari and Don spoke about bringing the DC","time":"9:42 AM","priority":"high"},
+    {"from":"Ari Chasin","subject":"Corner pilot, Sun 12/13","snippet":"GLASSCAST D1 day 107 Corner pilot daily Sunday, December 13","time":"8:18 AM","priority":"high"},
+    {"from":"Vistar Media Notifier","subject":"Vistar Scheduled Report: NYC Corner Venues","snippet":"Your scheduled report was successfully generated. Please see","time":"8:03 AM","priority":"low"}
   ],
   "kpi": {
       "events": 10,
