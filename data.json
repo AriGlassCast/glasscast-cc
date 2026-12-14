@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T18:08:30-05:00",
+  "updated": "2026-12-14T09:07:30-05:00",
   "calendar": [
     {"start":"2026-12-14T09:00","end":"2026-12-14T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-14T15:45","end":"2026-12-14T16:10","title":"Ryder PT @ 4:00pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-14T17:00","end":"2026-12-14T17:20","title":"Hebrew Lesson","meta":"Zoom · Carina, Nylah","dur":"20m","cal":"personal"},
     {"start":"2026-12-15T09:00","end":"2026-12-15T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-15T09:30","end":"2026-12-15T10:00","title":"Finalize Primesight","meta":"Teams · Adam, Doug, Don, Michael","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-15T09:30","end":"2026-12-15T10:00","title":"Finalize Primesight","meta":"Teams · Adam, Don, Michael, Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-15T10:30","end":"2026-12-15T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Shan, Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-15T14:15","end":"2026-12-15T14:40","title":"Louie Vet Appointment @ 2:30pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-15T14:30","end":"2026-12-15T14:55","title":"*2:40pm Ortho Appointment (Carina in office Ari will pick her up @ 2:10pm)","meta":"Carina","dur":"25m","cal":"personal"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-16T09:00","end":"2026-12-16T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Kevin Romano","subject":"Kevin meet Ari & Doug (Deakin contacts at GlassCast)","snippet":"Thank you for the detailed rundown. I'm sorry we missed this...","time":"3:30 PM","priority":"med"},
-    {"from":"CornerOS / Meridian","subject":"$3,032.60 today | CornerOS Meridian - Noon update","snippet":"Pilot $3032.60 reported so far; whole network $21514.38...","time":"12:06 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"Venue Payments","snippet":"Tuesday morning good for me as well","time":"3:54 PM","priority":"high"},
-    {"from":"Jessica Porterfield","subject":"Primesight Q4 2026 PerView Results","snippet":"Please find your Q4 PerView results attached. Our team is...","time":"12:36 PM","priority":"med"}
+    {"from":"Ari Chasin","subject":"Corner pilot, Sun 12/13","snippet":"GLASSCAST D1 day 107 Corner pilot daily Sunday, December 13","time":"8:18 AM","priority":"high"},
+    {"from":"Perion","subject":"Report GlassCast Previous Day is ready","snippet":"Report Ready A report is ready to be downloaded: GlassCast","time":"8:07 AM","priority":"low"},
+    {"from":"Vistar Media Notifier","subject":"Vistar Scheduled Report: NYC Corner Venues","snippet":"Your scheduled report was successfully generated. Please see","time":"8:03 AM","priority":"low"},
+    {"from":"Ari Chasin","subject":"Corner charts, Sun 12/13","snippet":"D1 $362.97 per screen on 9 of 9 vs the $24.26 line (+338.71)","time":"7:14 AM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
