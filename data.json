@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:06:30-05:00",
+  "updated": "2026-12-15T13:07:30-05:00",
   "calendar": [
     {"start":"2026-12-15T14:30","end":"2026-12-15T14:55","title":"*2:40pm Ortho Appointment (Carina in office Ari will pick her up @ 2:10pm)","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-15T18:00","end":"2026-12-15T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
@@ -9,13 +9,13 @@
     {"start":"2026-12-18T14:15","end":"2026-12-18T14:40","title":"Louie Vet Appointment @ 2:30pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-22T10:30","end":"2026-12-22T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Chris, Shan","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-22T10:30","end":"2026-12-22T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Ari Chasin","subject":"Re: Corner / Glasscast Update","snippet":"Shan Thank you for the call. We will follow up with the...","time":"11:09 AM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"$13,898 projected | GlassCast revenue","snippet":"$13898 projected today GlassCast revenue Tuesday, Dec 15...","time":"9:42 AM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"$14,460.54 estimated net | GlassCast reconciliation","snippet":"$14460.54 estimated net GlassCast reconciliation · Monday...","time":"8:58 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner pilot, Mon 12/14","snippet":"GLASSCAST D1 day 108 Corner pilot daily Monday, December 14...","time":"8:19 AM","priority":"high"}
+    {"from":"Doug Bideaux","subject":"$14,000 projected | GlassCast revenue","snippet":"$14000 projected today GlassCast revenue Tuesday, Dec 15","time":"12:40 PM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$13,898 projected | GlassCast revenue","snippet":"$13898 projected today GlassCast revenue Tuesday, Dec 15","time":"9:42 AM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$14,460.54 estimated net | GlassCast reconciliation","snippet":"$14460.54 estimated net GlassCast reconciliation - Monday, Dec 14","time":"8:58 AM","priority":"high"},
+    {"from":"Vistar Media Notifier","subject":"Vistar Scheduled Report: NYC Corner Venues","snippet":"Your scheduled report was successfully generated. Please see...","time":"8:02 AM","priority":"low"}
   ],
   "kpi": {
       "events": 9,
