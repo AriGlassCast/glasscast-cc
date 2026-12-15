@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:08:00-05:00",
+  "updated": "2026-12-15T18:07:45-05:00",
   "calendar": [
     {"start":"2026-12-15T18:00","end":"2026-12-15T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-16T09:00","end":"2026-12-16T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -8,16 +8,17 @@
     {"start":"2026-12-18T14:15","end":"2026-12-18T14:40","title":"Louie Vet Appointment @ 2:30pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-22T10:30","end":"2026-12-22T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-22T10:30","end":"2026-12-22T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Doug, Shan","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-22T18:00","end":"2026-12-22T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"}
   ],
   "mail": [
     {"from":"Fulbert Yao","subject":"Usage for Glasscast and Firefly","snippet":"Hi, Doug. Pls. find attached the current usage reports for...","time":"4:05 PM","priority":"med"},
-    {"from":"Fulbert Yao","subject":"Usage for PrimeSight","snippet":"Pls. find attached the current usage report for PrimeSight...","time":"4:05 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"$14,118 projected | GlassCast revenue","snippet":"$14118 projected today - Tuesday, Dec 15 - 3 pm ET checkpoint","time":"3:44 PM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"Fwd: GlassCast investment opportunity","snippet":"250k seed raise deck ---------- Forwarded message ---------","time":"1:52 PM","priority":"high"}
+    {"from":"Fulbert Yao","subject":"Usage for PrimeSight","snippet":"Hi, Doug. Pls. find attached the current usage report for...","time":"4:05 PM","priority":"med"},
+    {"from":"Doug Bideaux","subject":"$14,118 projected | GlassCast revenue","snippet":"$14118 projected today GlassCast revenue Tuesday, Dec 15...","time":"3:44 PM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"Fwd: GlassCast investment opportunity","snippet":"250k seed raise deck - Forwarded message from Doug Bideaux...","time":"1:52 PM","priority":"high"}
   ],
   "kpi": {
-      "events": 8,
+      "events": 9,
       "eventsLabel": "this week",
       "tasksComplete": 5,
       "tasksTotal": 8,
