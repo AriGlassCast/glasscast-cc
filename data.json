@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:06:40-05:00",
+  "updated": "2026-12-16T12:06:30-05:00",
   "calendar": [
     {"start":"2026-12-17T09:00","end":"2026-12-17T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-17T18:00","end":"2026-12-17T18:25","title":"Ryder PT @ 6:00pm","meta":"Carina","dur":"25m","cal":"personal"},
@@ -7,15 +7,15 @@
     {"start":"2026-12-18T14:15","end":"2026-12-18T14:40","title":"Louie Vet Appointment @ 2:30pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-22T10:30","end":"2026-12-22T11:00","title":"Corner / Glasscast Update","meta":"Meet · Chris, Doug, Shan","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-22T10:30","end":"2026-12-22T11:00","title":"Corner / Glasscast Update","meta":"Meet · Doug, Chris, Shan","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T18:00","end":"2026-12-22T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-23T09:00","end":"2026-12-23T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
+    {"from":"Ross Barish","subject":"Debt/Credit line Intro","snippet":"Dear Jon: Thank you, as always for assisting here. I CCed Ari","time":"11:11 AM","priority":"med"},
     {"from":"Doug Bideaux","subject":"$21,409 projected | GlassCast revenue","snippet":"$21409 projected today GlassCast revenue Wednesday, Dec 16","time":"9:45 AM","priority":"high"},
     {"from":"Doug Bideaux","subject":"GlassCast investor deck - $250K raise and 2027 plan","snippet":"Hey Ari, I pulled together a brain dump for you to use however","time":"9:36 AM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"Re: Adding more screens","snippet":"Hi Surya, $300 is the total but I have been reviewing the numbers","time":"8:35 AM","priority":"high"},
-    {"from":"Michael Rudich","subject":"9 EMG Stack PR DC Screens Converted To Primesight","snippet":"Good Morning Doug, As requested, at around 5:30 PM yesterday we","time":"7:13 AM","priority":"med"}
+    {"from":"Doug Bideaux","subject":"Re: Adding more screens","snippet":"Hi Surya, $300 is the total but I have been reviewing the","time":"8:35 AM","priority":"high"}
   ],
   "kpi": {
       "events": 9,
