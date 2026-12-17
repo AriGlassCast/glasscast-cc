@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:07:00-05:00",
+  "updated": "2026-12-17T17:07:30-05:00",
   "calendar": [
     {"start":"2026-12-17T18:00","end":"2026-12-17T18:25","title":"Ryder PT @ 6:00pm","meta":"","dur":"25m","cal":"glasscast"},
     {"start":"2026-12-17T18:00","end":"2026-12-17T18:25","title":"Ryder PT @ 6:00pm","meta":"Carina","dur":"25m","cal":"personal"},
@@ -13,10 +13,10 @@
     {"start":"2026-12-24T09:00","end":"2026-12-24T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"$19,187 projected | GlassCast revenue","snippet":"$19187 projected today GlassCast revenue Thursday, Dec 17","time":"3:43 PM","priority":"high"},
+    {"from":"Richard Plaskow","subject":"Re: LCD development samples - Proposal and invoice","snippet":"Hi Doug, Ari, I'm signing off for the year as of tomorrow pm.","time":"4:26 PM","priority":"med"},
+    {"from":"Doug Bideaux","subject":"$19,187 projected | GlassCast revenue","snippet":"$19187 projected today GlassCast revenue Thursday, Dec 17...","time":"3:43 PM","priority":"high"},
     {"from":"Michael Rudich","subject":"Installations Using Ari","snippet":"Michael Rudich is inviting you to a scheduled Zoom meeting.","time":"2:50 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"$18,698 projected | GlassCast revenue","snippet":"$18698 projected today GlassCast revenue Thursday, Dec 17","time":"12:41 PM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner pilot, Wed 12/16","snippet":"GLASSCAST D1 day 110 Corner pilot daily Wednesday, December 16","time":"8:30 AM","priority":"high"}
+    {"from":"Doug Bideaux","subject":"$18,698 projected | GlassCast revenue","snippet":"$18698 projected today GlassCast revenue Thursday, Dec 17...","time":"12:41 PM","priority":"high"}
   ],
   "kpi": {
       "events": 10,
