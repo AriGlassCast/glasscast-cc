@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:07:00-05:00",
+  "updated": "2026-12-17T09:07:00-05:00",
   "calendar": [
     {"start":"2026-12-17T09:00","end":"2026-12-17T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-17T18:00","end":"2026-12-17T18:25","title":"Ryder PT @ 6:00pm","meta":"Carina","dur":"25m","cal":"personal"},
@@ -8,16 +8,17 @@
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T18:00","end":"2026-12-22T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
-    {"start":"2026-12-23T09:00","end":"2026-12-23T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-23T09:00","end":"2026-12-23T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-24T09:00","end":"2026-12-24T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"$20,512 projected | GlassCast revenue","snippet":"$20512 projected today GlassCast revenue Wednesday, Dec 16","time":"3:40 PM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"$21,141 projected | GlassCast revenue","snippet":"$21141 projected today GlassCast revenue Wednesday, Dec 16","time":"12:40 PM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"GlassCast investor deck - $250K raise and 2027 plan","snippet":"Hey Ari, I pulled together a brain dump for you to use...","time":"9:36 AM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"Re: Adding more screens","snippet":"Hi Surya, $300 is the total but I have been reviewing the...","time":"8:35 AM","priority":"high"}
+    {"from":"Ari Chasin","subject":"Corner pilot, Wed 12/16","snippet":"GLASSCAST D1 day 110 Corner pilot daily Wednesday, December 16","time":"8:30 AM","priority":"high"},
+    {"from":"Perion","subject":"Report GlassCast Previous Day is ready","snippet":"Report Ready A report is ready to be downloaded: GlassCast Previous Day","time":"8:06 AM","priority":"low"},
+    {"from":"Ari Chasin","subject":"Corner charts, Wed 12/16","snippet":"Corner charts for Wed 12/16, drawn at 7:10 AM ET from the 4 early Vistar files","time":"7:10 AM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$18,579.88 estimated net | GlassCast reconciliation","snippet":"$18579.88 estimated net · Unchanged from the midnight estimate.","time":"7:02 AM","priority":"high"}
   ],
   "kpi": {
-      "events": 8,
+      "events": 9,
       "eventsLabel": "this week",
       "tasksComplete": 5,
       "tasksTotal": 8,
