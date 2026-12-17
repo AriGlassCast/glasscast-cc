@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:07:00-05:00",
+  "updated": "2026-12-17T13:07:30-05:00",
   "calendar": [
     {"start":"2026-12-17T18:00","end":"2026-12-17T18:25","title":"Ryder PT @ 6:00pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-18T09:00","end":"2026-12-18T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -11,10 +11,10 @@
     {"start":"2026-12-24T09:00","end":"2026-12-24T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Doug Bideaux","subject":"$15,977 projected | GlassCast revenue","snippet":"$15977 projected today GlassCast revenue Thursday, Dec 17...","time":"9:42 AM","priority":"high"},
-    {"from":"Ari Chasin","subject":"Corner pilot, Wed 12/16","snippet":"GLASSCAST D1 day 110 Corner pilot daily Wednesday, December 16...","time":"8:30 AM","priority":"high"},
-    {"from":"Vistar Media Notifier","subject":"Vistar Scheduled Report: NYC Corner Venues","snippet":"Your scheduled report was successfully generated. Please see...","time":"8:02 AM","priority":"low"},
-    {"from":"Doug Bideaux","subject":"$18,579.88 estimated net | GlassCast reconciliation","snippet":"$18579.88 estimated net GlassCast reconciliation Wednesday...","time":"7:02 AM","priority":"high"}
+    {"from":"Doug Bideaux","subject":"$18,698 projected | GlassCast revenue","snippet":"$18698 projected today GlassCast revenue Thursday, Dec 17 · Noon ET","time":"12:41 PM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$15,977 projected | GlassCast revenue","snippet":"$15977 projected today GlassCast revenue Thursday, Dec 17 · 9 am ET","time":"9:42 AM","priority":"high"},
+    {"from":"Ari Chasin","subject":"Corner pilot, Wed 12/16","snippet":"GLASSCAST D1 day 110 Corner pilot daily Wednesday, December 16","time":"8:30 AM","priority":"high"},
+    {"from":"Ari Chasin","subject":"Corner charts, Wed 12/16","snippet":"Corner charts for Wed 12/16, drawn at 7:10 AM ET from the 4 early","time":"7:10 AM","priority":"high"}
   ],
   "kpi": {
       "events": 8,
