@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:06:30-05:00",
+  "updated": "2026-12-18T12:08:00-05:00",
   "calendar": [
     {"start":"2026-12-18T14:45","end":"2026-12-18T15:45","title":"Louie Vet Appointment @ 3:00pm (moved from 2:30pm)","meta":"Carina","dur":"1h","cal":"personal"},
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -12,10 +12,10 @@
     {"start":"2026-12-25T09:00","end":"2026-12-25T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Bryan Meszaros","subject":"XUSC: Cheers to 2026... Here's to 2027!","snippet":"Before we close out the year, here's a little look back at...","time":"10:15 AM","priority":"low"},
-    {"from":"Chris Waterman","subject":"Re: Miami test","snippet":"Thanks Doug, I'm aligned with this. Let us know what you need...","time":"10:12 AM","priority":"med"},
+    {"from":"Chris Waterman","subject":"Re: Miami test","snippet":"Thanks Doug, I'm aligned with this. Let us know what you need","time":"10:12 AM","priority":"med"},
     {"from":"Doug Bideaux","subject":"Bikeep Follow-Up","snippet":"Hey Shan, Following up on our conversation the other day...","time":"10:08 AM","priority":"high"},
-    {"from":"Doug Bideaux","subject":"$15,054 projected | GlassCast revenue","snippet":"$15054 projected today GlassCast revenue Friday, Dec 18...","time":"9:44 AM","priority":"high"}
+    {"from":"Doug Bideaux","subject":"$15,054 projected | GlassCast revenue","snippet":"$15054 projected today GlassCast revenue Friday, Dec 18...","time":"9:44 AM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$18,113.63 estimated net | GlassCast reconciliation","snippet":"$18113.63 estimated net GlassCast reconciliation · Thursday...","time":"8:48 AM","priority":"high"}
   ],
   "kpi": {
       "events": 9,
