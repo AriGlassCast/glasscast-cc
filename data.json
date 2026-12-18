@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:07:30-05:00",
+  "updated": "2026-12-18T18:06:30-05:00",
   "calendar": [
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
@@ -11,7 +11,7 @@
     {"start":"2026-12-25T09:00","end":"2026-12-25T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Jonathan Stammelman","subject":"Re: final steps","snippet":"After 10 AM works for me. Jon Sent from my iPhone","time":"5:02 PM","priority":"med"},
+    {"from":"Jonathan Stammelman","subject":"Re: final steps","snippet":"After 10 AM works for me. Jon - Sent from my iPhone","time":"5:02 PM","priority":"med"},
     {"from":"Doug Bideaux","subject":"$14,135 projected | GlassCast revenue","snippet":"$14135 projected today GlassCast revenue Friday, Dec 18 · 3 pm","time":"3:42 PM","priority":"high"},
     {"from":"Altug Simsek","subject":"Introduction - LG x GlassCast","snippet":"Hi Woomin, Aram, Ari and Doug, As discussed with both sides,","time":"12:51 PM","priority":"med"},
     {"from":"Chris Waterman","subject":"Re: Miami test","snippet":"Thanks Doug, I'm aligned with this. Let us know what you need","time":"10:12 AM","priority":"med"}
