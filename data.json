@@ -1,7 +1,6 @@
 {
-  "updated": "2026-12-18T15:07:00-05:00",
+  "updated": "2026-12-18T16:07:00-05:00",
   "calendar": [
-    {"start":"2026-12-18T14:45","end":"2026-12-18T15:45","title":"Louie Vet Appointment @ 3:00pm (moved from 2:30pm)","meta":"Carina","dur":"1h","cal":"personal"},
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T16:45","end":"2026-12-22T17:10","title":"RYDER'S PT APPOINTMENT @ 5pm","meta":"Carina","dur":"25m","cal":"personal"},
@@ -12,13 +11,13 @@
     {"start":"2026-12-25T09:00","end":"2026-12-25T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Don Winter","subject":"RE: final steps","snippet":"Hi Jonathan, Lets set up a call for early next week.","time":"1:56 PM","priority":"med"},
-    {"from":"Altug Simsek","subject":"Introduction - LG x GlassCast","snippet":"Hi Woomin, Aram, Ari and Doug, As discussed with both sides,","time":"12:51 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"$15,352 projected | GlassCast revenue","snippet":"$15352 projected today GlassCast revenue Friday, Dec 18","time":"12:41 PM","priority":"high"},
-    {"from":"Chris Waterman","subject":"Re: Miami test","snippet":"Thanks Doug, I'm aligned with this. Let us know what you need","time":"10:12 AM","priority":"med"}
+    {"from":"Jonathan Stammelman","subject":"Re: final steps","snippet":"I'm around through the end of the year","time":"3:47 PM","priority":"med"},
+    {"from":"Doug Bideaux","subject":"$14,135 projected | GlassCast revenue","snippet":"$14135 projected today GlassCast revenue Friday, Dec 18 · 3 pm","time":"3:42 PM","priority":"high"},
+    {"from":"Altug Simsek","subject":"Introduction - LG x GlassCast","snippet":"Hi Woomin, Aram, Ari and Doug, As discussed with both sides...","time":"12:51 PM","priority":"med"},
+    {"from":"Chris Waterman","subject":"Re: Miami test","snippet":"Thanks Doug, I'm aligned with this. Let us know what you need...","time":"10:12 AM","priority":"med"}
   ],
   "kpi": {
-      "events": 9,
+      "events": 8,
       "eventsLabel": "this week",
       "tasksComplete": 5,
       "tasksTotal": 8,
