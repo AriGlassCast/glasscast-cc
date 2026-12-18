@@ -1,23 +1,24 @@
 {
-  "updated": "2026-12-17T18:07:30-05:00",
+  "updated": "2026-12-18T09:07:30-05:00",
   "calendar": [
-    {"start":"2026-12-17T18:00","end":"2026-12-17T18:25","title":"Ryder PT @ 6:00pm","meta":"Carina","dur":"25m","cal":"personal"},
     {"start":"2026-12-18T09:00","end":"2026-12-18T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-18T14:45","end":"2026-12-18T15:45","title":"Louie Vet Appointment @ 3:00pm (moved from 2:30pm)","meta":"Vet","dur":"1h","cal":"glasscast"},
     {"start":"2026-12-18T14:45","end":"2026-12-18T15:45","title":"Louie Vet Appointment @ 3:00pm (moved from 2:30pm)","meta":"Carina","dur":"1h","cal":"personal"},
     {"start":"2026-12-21T09:00","end":"2026-12-21T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T09:00","end":"2026-12-22T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
     {"start":"2026-12-22T18:00","end":"2026-12-22T19:30","title":"Nylah Volleyball 6-7:30pm","meta":"Carina","dur":"1h30","cal":"personal"},
     {"start":"2026-12-23T09:00","end":"2026-12-23T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
-    {"start":"2026-12-24T09:00","end":"2026-12-24T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
+    {"start":"2026-12-24T09:00","end":"2026-12-24T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"},
+    {"start":"2026-12-25T09:00","end":"2026-12-25T09:30","title":"Daily Stand up","meta":"Meet · Doug","dur":"30m","cal":"glasscast"}
   ],
   "mail": [
-    {"from":"Richard Plaskow","subject":"Re: LCD development samples - Proposal and invoice","snippet":"Hi Doug, Ari, I'm signing off for the year as of tomorrow pm...","time":"4:26 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"$19,187 projected | GlassCast revenue","snippet":"$19187 projected today GlassCast revenue Thursday, Dec 17...","time":"3:43 PM","priority":"high"},
-    {"from":"Michael Rudich","subject":"Installations Using Ari","snippet":"Michael Rudich is inviting you to a scheduled Zoom meeting.","time":"2:50 PM","priority":"med"},
-    {"from":"Doug Bideaux","subject":"$18,698 projected | GlassCast revenue","snippet":"$18698 projected today GlassCast revenue Thursday, Dec 17...","time":"12:41 PM","priority":"high"}
+    {"from":"Ari Chasin","subject":"Corner pilot, Thu 12/17","snippet":"GLASSCAST D1 day 111 Corner pilot daily Thursday, December 17","time":"8:56 AM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$18,113.63 estimated net | GlassCast reconciliation","snippet":"$18113.63 estimated net GlassCast reconciliation · Thursday","time":"8:48 AM","priority":"high"},
+    {"from":"Doug Bideaux","subject":"$14,328 projected | GlassCast revenue","snippet":"$14328 projected today GlassCast revenue Friday, Dec 18","time":"8:46 AM","priority":"high"},
+    {"from":"Altug Simsek","subject":"Re: Inventory Collection & Next Steps","snippet":"Hi Doug and Ari, I wanted to follow up on my note from last week.","time":"8:00 AM","priority":"med"}
   ],
   "kpi": {
-      "events": 8,
+      "events": 9,
       "eventsLabel": "this week",
       "tasksComplete": 5,
       "tasksTotal": 8,
